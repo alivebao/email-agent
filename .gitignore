@@ -1,0 +1,7 @@
+node_modules/
+.npm-cache/
+.env
+web/dist/
+data/sent.jsonl
+data/runs/
+*.log

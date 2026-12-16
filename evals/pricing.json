@@ -1,0 +1,25 @@
+{
+  "source": "https://api-docs.deepseek.com/quick_start/pricing",
+  "fetchedAt": "2026-12-16",
+  "currency": "USD",
+  "unit": "per 1M tokens",
+  "models": {
+    "deepseek-flash": {
+      "peak": { "inputCacheHit": 0.006, "inputCacheMiss": 0.3, "output": 1.2 },
+      "offPeak": { "inputCacheHit": 0.003, "inputCacheMiss": 0.15, "output": 0.6 }
+    },
+    "deepseek-v4-pro": {
+      "peak": { "inputCacheHit": 0.044, "inputCacheMiss": 1.32, "output": 3.96 },
+      "offPeak": { "inputCacheHit": 0.022, "inputCacheMiss": 0.66, "output": 1.98 }
+    }
+  },
+  "aliases": {
+    "deepseek-chat": "deepseek-flash"
+  },
+  "peakHoursUtc": "工作日 01:00-04:00 与 06:00-10:00 UTC；其余时段及周末/中国法定节假日为 off-peak",
+  "notes": [
+    "本次 .env 配置的 AGENT_MODEL 为 deepseek-chat；官方现价表未单列该名称，按官方页面对 deepseek-flash 的现行价格估算（假设 deepseek-chat 是兼容别名）。",
+    "实际费用以服务商账单为准；本报告的成本是按 token 与公开单价计算出的估算值。",
+    "中国法定节假日未在代码中建模，peak/off-peak 只按 UTC 时间段和周末判断。"
+  ]
+}

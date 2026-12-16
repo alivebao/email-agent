@@ -1,0 +1,27 @@
+{
+  "name": "email-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:web": "vite",
+    "build:web": "vite build",
+    "server": "node src/server.ts",
+    "start": "node src/server.ts",
+    "test": "node tests/tools.test.ts && node tests/server.test.ts && node tests/eval-judge.test.ts",
+    "typecheck": "tsc --noEmit",
+    "eval": "node evals/run.ts"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  }
+}
